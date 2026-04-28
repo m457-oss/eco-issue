@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Екологічні проблеми</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        nav {
+            background: #2e7d32;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            margin-right: 15px;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .content {
+            padding: 20px;
+        }
+
+        h1 {
+            color: #1b5e20;
+        }
+
+        h2 {
+            color: #388e3c;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a onclick="showPage()">Екологічні проблеми</a>
+</nav>
+
+<div class="content" id="content">
+    <!-- Контент вставляється через JS -->
+</div>
+
+<script>
+function showPage() {
+    document.getElementById("content").innerHTML = `
+        <h1>Сім екологічних проблем України</h1>
+
+        <h2>Неякісна вода</h2>
+        <p>Вода в багатьох регіонах України не відповідає стандартам якості...</p>
+
+        <h2>Забруднення повітря</h2>
+        <p>Викиди заводів і транспорту погіршують якість повітря...</p>
+
+        <h2>Вирубка лісів</h2>
+        <p>Незаконна вирубка лісів призводить до екологічних проблем...</p>
+
+        <h2>Сміттєзвалища</h2>
+        <p>Переповнені полігони шкодять довкіллю...</p>
+
+        <h2>Забруднення річок</h2>
+        <p>Скидання відходів у річки погіршує екосистему...</p>
+
+        <h2>Зміна клімату</h2>
+        <p>Підвищення температури впливає на природу України...</p>
+
+        <h2>Втрата біорізноманіття</h2>
+        <p>Зникають рідкісні види тварин і рослин...</p>
+    `;
+}
+
+// показати сторінку одразу
+showPage();
+</script>
+
+</body>
+</html>
